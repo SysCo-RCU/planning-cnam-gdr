@@ -1,4 +1,4 @@
-name: Vérification du planning Cnam BTP
+name: Vérification du planning Cnam Gestion des risques
 
 on:
   # La verification tourne toutes les 10 min grace au job "relancer" ci-dessous, qui est
@@ -6,7 +6,7 @@ on:
   # passage est quand meme programme -> la chaine ne peut pas mourir sur un seul incident.
   # Le workflow_dispatch part toujours a l'heure (contrairement au cron, souvent saute par GitHub).
   # La programmation cron ci-dessous ne sert que de secours pour redemarrer la chaine si besoin.
-  # Pour tout arreter : onglet Actions -> "Verification du planning Cnam BTP" -> Disable workflow.
+  # Pour tout arreter : onglet Actions -> "Verification du planning Cnam Gestion des risques" -> Disable workflow.
   schedule:
     - cron: '3-59/10 * * * *'
   workflow_dispatch:
