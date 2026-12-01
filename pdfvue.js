@@ -15,7 +15,7 @@
       <div class="pdfv-act">
         <button class="ib pdfv-moins" aria-label="Dézoomer">−</button>
         <button class="ib pdfv-plus" aria-label="Zoomer">+</button>
-        <a class="btn ghost pdfv-dl" download="calendrier-cnam-ING7400A.pdf">Télécharger</a>
+        <a class="btn ghost pdfv-dl" download="calendrier-cnam-ING7000A.pdf">Télécharger</a>
         <button class="btn pdfv-x">✕ Fermer</button>
       </div>
     </div>
