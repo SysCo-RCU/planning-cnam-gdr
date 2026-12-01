@@ -1,0 +1,34 @@
+name: Retirer (P) du sous-titre (passage unique)
+on:
+  push:
+    paths:
+      - '.github/workflows/patch-p.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+      - name: Patcher app.js
+        run: |
+          echo 'aW1wb3J0IHN5cwpwPSdhcHAuanMnCnM9b3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpPTEQ9ImcucmVwbGFjZSgvXFxzKyhBbm51ZWx8UHJlbWllciBzZW1lc3RyZXxTZWNvbmQgc2VtZXN0cmUpJC9pLCAnJyl9IgpORVc9ImcucmVwbGFjZSgvXFxzKyhBbm51ZWx8UHJlbWllciBzZW1lc3RyZXxTZWNvbmQgc2VtZXN0cmUpJC9pLCAnJykucmVwbGFjZSgvXFxzKlxcKFBcXClcXHMqJC9pLCAnJyl9IgpuPXMuY291bnQoT0xEKQpwcmludCgib2NjdXJyZW5jZXMgT0xEOiIsbikKYXNzZXJ0IG49PTEsICJhdHRlbmR1IDEgb2NjdXJyZW5jZSwgdHJvdXZlICVkIiVuCmFzc2VydCBORVcgbm90IGluIHMsICJkZWphIHBhdGNoZSIKcz1zLnJlcGxhY2UoT0xELE5FVykKb3BlbihwLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgicGF0Y2ggYXBwbGlxdWUiKQo=' | base64 -d > patch_app.py
+          python patch_app.py
+          rm -f patch_app.py
+          grep -n "Grand Est" app.js
+      - name: Commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "rien a committer"; else
+            git commit -m "Sous-titre : retirer le suffixe (P) previsionnel"
+            git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
+          fi
