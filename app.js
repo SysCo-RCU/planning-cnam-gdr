@@ -39,8 +39,8 @@ const icon = {
 
 /* ================================================================ état */
 const S = { data: null, changes: [], tab: 'week', week: monday(new Date()), month: new Date(new Date().getFullYear(), new Date().getMonth(), 1), q: '', semaines: [], off: new Set(JSON.parse(localStorageGet('off') || '[]')), colors: new Map(), recent: new Map(), ghosts: [] };
-function localStorageGet(k) { try { return localStorage.getItem('planning-cnam-btp:' + k); } catch { return null; } }
-function localStorageSet(k, v) { try { localStorage.setItem('planning-cnam-btp:' + k, v); } catch {} }
+function localStorageGet(k) { try { return localStorage.getItem('planning-cnam-gdr:' + k); } catch { return null; } }
+function localStorageSet(k, v) { try { localStorage.setItem('planning-cnam-gdr:' + k, v); } catch {} }
 const couleur = (e) => S.colors.get(matiere(e)) || '#888';
 const visible = (e) => !S.off.has(matiere(e));
 

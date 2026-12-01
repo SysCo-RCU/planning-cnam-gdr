@@ -250,7 +250,7 @@ function plier(ligne) {
 export function genererIcs(events) {
   const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
   const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//planning-cnam//FR', 'CALSCALE:GREGORIAN',
-    'METHOD:PUBLISH', 'X-WR-CALNAME:Planning Cnam BTP', 'X-WR-TIMEZONE:Europe/Paris',
+    'METHOD:PUBLISH', 'X-WR-CALNAME:Planning Cnam Gestion des risques', 'X-WR-TIMEZONE:Europe/Paris',
     'REFRESH-INTERVAL;VALUE=DURATION:PT2H', ...VTIMEZONE];
   for (const e of events) {
     const d = e.date.replace(/-/g, '');
@@ -263,7 +263,7 @@ export function genererIcs(events) {
       e.ue && `UE : ${e.ue}`,
       e.notes && e.notes,
     ].filter(Boolean).join('\n');
-    L.push('BEGIN:VEVENT', `UID:${uid}@planning-cnam-btp`, `DTSTAMP:${stamp}`,
+    L.push('BEGIN:VEVENT', `UID:${uid}@planning-cnam-gdr`, `DTSTAMP:${stamp}`,
       `DTSTART;TZID=Europe/Paris:${d}T${e.start.replace(':', '')}00`,
       `DTEND;TZID=Europe/Paris:${d}T${e.end.replace(':', '')}00`,
       `SUMMARY:${echapper(titre)}`,
@@ -313,7 +313,7 @@ export function emailChangements(changes, pageUrl) {
   const html = `<div style="font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f5f5f7;padding:24px">
   <div style="max-width:620px;margin:auto;background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e5e5ea">
     <div style="background:#c1002a;color:#fff;padding:18px 22px">
-      <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85">Planning Cnam BTP</div>
+      <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85">Planning Cnam Gestion des risques</div>
       <div style="font-size:20px;font-weight:700;margin-top:4px">${n} modification${n > 1 ? 's' : ''} détectée${n > 1 ? 's' : ''}</div>
     </div>
     <table style="width:100%;border-collapse:collapse">${lignes}</table>
@@ -327,7 +327,7 @@ export function emailChangements(changes, pageUrl) {
     return `${lib} : ${nomCours(e)} — ${quand(e)} (${e.room})`;
   }).join('\n') + (pageUrl ? `\n\nVoir le planning : ${pageUrl}` : '');
   const premier = changes[0].after || changes[0].before;
-  const sujet = `📅 Planning Cnam BTP : ${n} modification${n > 1 ? 's' : ''} (${premier.code} ${dateLisible(premier.date)}${n > 1 ? '…' : ''})`;
+  const sujet = `📅 Planning Cnam Gestion des risques : ${n} modification${n > 1 ? 's' : ''} (${premier.code} ${dateLisible(premier.date)}${n > 1 ? '…' : ''})`;
   return { sujet, html, texte };
 }
 
@@ -350,7 +350,7 @@ export async function envoyerMail({ sujet, html, texte }) {
   const cci = [...new Set((MAIL_TO || '').split(/[,;\s]+/).map((a) => a.trim().toLowerCase()).filter(Boolean))]
     .filter((a) => a !== moi);
   await transport.sendMail({
-    from: `"Planning Cnam BTP (ne pas répondre)" <${SMTP_USER}>`,
+    from: `"Planning Cnam Gestion des risques (ne pas répondre)" <${SMTP_USER}>`,
     to: SMTP_USER,
     bcc: cci,
     subject: sujet, html, text: texte,

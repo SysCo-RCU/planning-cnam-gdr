@@ -280,12 +280,12 @@ async function main() {
   await fs.mkdir(DATA, { recursive: true });
 
   if (process.env.TEST_EMAIL === 'true') {
-    await notifier('✅ Planning Cnam BTP : notification de test', [
+    await notifier('✅ Planning Cnam Gestion des risques : notification de test', [
       'Les notifications de ton planning Cnam fonctionnent.',
       'Tu recevras un message comme celui-ci dès qu’un cours est ajouté, supprimé, déplacé ou modifié.',
     ]);
     await envoyerMailSiConfigure({
-      sujet: '✅ Planning Cnam BTP : e-mail de test',
+      sujet: '✅ Planning Cnam Gestion des risques : e-mail de test',
       html: `<p>Les notifications de ton planning Cnam fonctionnent.</p>${PAGE_URL ? `<p><a href="${PAGE_URL}">Voir le planning</a></p>` : ''}`,
       texte: `Les notifications de ton planning Cnam fonctionnent.\n${PAGE_URL}`,
     });
@@ -409,11 +409,11 @@ async function main() {
   } else if (!ancien) {
     await ecrireJson(fChanges, historique);
     const nbExamens = events.filter((e) => e.exam).length;
-    await notifier('✅ Suivi du planning Cnam BTP activé', [`${events.length} créneaux lus (dont ${nbExamens} examens) du ${dateLisible(debut)} au ${dateLisible(fin)}.`]);
+    await notifier('✅ Suivi du planning Cnam Gestion des risques activé', [`${events.length} créneaux lus (dont ${nbExamens} examens) du ${dateLisible(debut)} au ${dateLisible(fin)}.`]);
     await envoyerMailSiConfigure({
-      sujet: '✅ Suivi du planning Cnam BTP activé',
+      sujet: '✅ Suivi du planning Cnam Gestion des risques activé',
       html: `<p>Le suivi de ton planning Cnam est en place : <b>${events.length}</b> créneaux lus (dont ${nbExamens} examens) du ${dateLisible(debut)} au ${dateLisible(fin)}.</p><p>Tu recevras un e-mail dès qu'un cours est ajouté, supprimé, déplacé ou modifié.</p>${PAGE_URL ? `<p><a href="${PAGE_URL}">Voir le planning</a></p>` : ''}`,
-      texte: `Suivi du planning Cnam BTP activé : ${events.length} créneaux lus.\n${PAGE_URL}`,
+      texte: `Suivi du planning Cnam Gestion des risques activé : ${events.length} créneaux lus.\n${PAGE_URL}`,
     });
   } else {
     console.log(corriges ? 'Planning rétabli, rien à signaler.' : 'Nouvelles semaines ajoutées, pas de modification à signaler.');

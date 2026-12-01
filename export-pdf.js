@@ -122,14 +122,14 @@ html.pdfx .mnote{display:none}
     const maintenant = new Date().toLocaleString(html.lang === 'en' ? 'en-GB' : 'fr-FR', { dateStyle: 'long', timeStyle: 'short' });
     tete.innerHTML = '';
     const h = document.createElement('h1');
-    h.textContent = `Planning Cnam BTP — ${onglet}${periode ? ` · ${periode}` : ''}`;
+    h.textContent = `Planning Cnam Gestion des risques — ${onglet}${periode ? ` · ${periode}` : ''}`;
     const p = document.createElement('p');
     p.textContent = `${sous}\n${tx('Exporté le', 'Exported on')} ${maintenant}`;
     p.style.whiteSpace = 'pre-line';
     tete.append(h, p);
     const paysage = !S.q && ['week', 'month'].includes(S.tab);
     page.textContent = `@page{size:A4 ${paysage ? 'landscape' : 'portrait'};margin:10mm}`;
-    const nom = `Planning Cnam BTP - ${onglet}${periode ? ` - ${periode}` : ''}`.replace(/[\\/:*?"<>|«»“”.]/g, '').replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim();
+    const nom = `Planning Cnam Gestion des risques - ${onglet}${periode ? ` - ${periode}` : ''}`.replace(/[\\/:*?"<>|«»“”.]/g, '').replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim();
     return { paysage, nom };
   }
 
@@ -185,7 +185,7 @@ html.pdfx .mnote{display:none}
     const k = canvas.width / largeur;
     const { jsPDF } = window.jspdf;
     const pdf = new jsPDF({ orientation: paysage ? 'landscape' : 'portrait', unit: 'mm', format: 'a4', compress: true });
-    pdf.setProperties({ title: nom, creator: 'Planning Cnam BTP' });
+    pdf.setProperties({ title: nom, creator: 'Planning Cnam Gestion des risques' });
     if (!pages.length) pages = [[0, canvas.height / k]];
     pages.forEach(([a, b], i) => {
       const y = Math.round(a * k), h = Math.min(Math.round((b - a) * k), canvas.height - y);

@@ -14,7 +14,7 @@
 
   /* ============================================================ vue grille */
   const PX = 56;   // hauteur d'une heure, en pixels
-  let mode = mem.get('planning-cnam-btp:vueSemaine') === 'grille' ? 'grille' : 'cartes';
+  let mode = mem.get('planning-cnam-gdr:vueSemaine') === 'grille' ? 'grille' : 'cartes';
   const ICONES = {
     cartes: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
     grille: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>',
@@ -34,7 +34,7 @@
       `<button type="button" role="radio" aria-checked="${mode === v}" data-v="${v}">${ICONES[v]}<span>${l}</span></button>`).join('');
     bascule.querySelectorAll('button').forEach((b) => (b.onclick = () => {
       mode = b.dataset.v;
-      mem.set('planning-cnam-btp:vueSemaine', mode);
+      mem.set('planning-cnam-gdr:vueSemaine', mode);
       rendreVue();
     }));
   }
@@ -115,9 +115,9 @@
   // Deux sources : data/sondages.json (sondages publiés dans le dépôt) et le mini-serveur
   // Google Apps Script dont l'adresse est dans ce même fichier (« api ») : sondages créés
   // depuis la page. Seul l'appareil qui a créé un sondage peut le supprimer (vérifié par le serveur).
-  const API = 'https://countapi.mileshilliard.com/api/v1', P = 'sysco-rcu-planning-cnam-btp-sondage-';
-  const CLE_VOTES = 'planning-cnam-btp:votes', CLE_ATTENTE = 'planning-cnam-btp:votes-attente';
-  const CLE_SECRET = 'planning-cnam-btp:cle-sondages', CLE_MIENS = 'planning-cnam-btp:mes-sondages';
+  const API = 'https://countapi.mileshilliard.com/api/v1', P = 'sysco-rcu-planning-cnam-gdr-sondage-';
+  const CLE_VOTES = 'planning-cnam-gdr:votes', CLE_ATTENTE = 'planning-cnam-gdr:votes-attente';
+  const CLE_SECRET = 'planning-cnam-gdr:cle-sondages', CLE_MIENS = 'planning-cnam-gdr:mes-sondages';
   const lireJSON = (k, def) => { try { return JSON.parse(mem.get(k) || '') ?? def; } catch { return def; } };
   let votes = lireJSON(CLE_VOTES, {}) || {}, attente = lireJSON(CLE_ATTENTE, []) || [], miens = lireJSON(CLE_MIENS, []) || [];
   const comptes = {};
@@ -259,13 +259,13 @@
         const r = await serveurPost({ a: 'creer', question, detail: f.detail.value.trim(), options, fin, auteur: f.auteur.value.trim(), cle: secret() });
         if (!r || !r.ok) { err.textContent = erreur(r && r.erreur); bouton.disabled = false; return; }
         miens.push(r.id); mem.set(CLE_MIENS, JSON.stringify(miens));
-        if (f.auteur.value.trim()) mem.set('planning-cnam-btp:prenom', f.auteur.value.trim());
+        if (f.auteur.value.trim()) mem.set('planning-cnam-gdr:prenom', f.auteur.value.trim());
         formOuvert = false; zone.innerHTML = ''; majBoutonCreer();
         await chargerDistants();
         rafraichir(true);
       } catch { err.textContent = erreur('reseau'); bouton.disabled = false; }
     };
-    const prenom = mem.get('planning-cnam-btp:prenom');
+    const prenom = mem.get('planning-cnam-gdr:prenom');
     if (prenom) f.auteur.value = prenom;
     f.question.focus();
   }

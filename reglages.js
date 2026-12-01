@@ -1,7 +1,7 @@
 /* Paramètres de la page : langue, thème, couleur, taille du texte, onglet d'ouverture, affichage.
    Tout est enregistré sur l'appareil (localStorage), rien n'est envoyé. */
 (() => {
-  const CLE = 'planning-cnam-btp:reglages';
+  const CLE = 'planning-cnam-gdr:reglages';
   const DEFAUT = {
     langue: 'fr', theme: 'auto', accent: 'cnam', taille: 'normal', onglet: 'week',
     frise: true, fantomes: true, weekend: true, compact: false, animations: true,

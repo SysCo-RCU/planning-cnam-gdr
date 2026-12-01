@@ -9,7 +9,7 @@
    l'ouverture, puis sont remplacés par les chiffres à jour dès que le service répond.
    Ouvrir la page une fois avec ?moi à la fin de l'adresse : cet appareil n'est plus compté. */
 (() => {
-  const API = 'https://countapi.mileshilliard.com/api/v1', P = 'sysco-rcu-planning-cnam-btp-';
+  const API = 'https://countapi.mileshilliard.com/api/v1', P = 'sysco-rcu-planning-cnam-gdr-';
   const TRANCHE = 120000, CASES = 15; // tranches de 2 min, 15 cases réutilisées
   const DELAI = 4000; // une requête sans réponse au bout de 4 s est abandonnée puis relancée
   const RYTHME = 15000; // relecture toutes les 15 s tant que la page est à l'écran
@@ -31,7 +31,7 @@
   const val = { vues: null, personnes: null, enligne: null };
   let frais = false;
   try {
-    const c = JSON.parse(mem.get('cnam-btp-compteur2') || 'null');
+    const c = JSON.parse(mem.get('cnam-gdr-compteur2') || 'null');
     if (c) {
       val.vues = c.vues; val.personnes = c.personnes;
       if (Date.now() - c.ts < 2 * TRANCHE) val.enligne = c.enligne;
@@ -56,7 +56,7 @@
 
   function aJour() {
     frais = true;
-    mem.set('cnam-btp-compteur2', JSON.stringify({ vues: val.vues, personnes: val.personnes, enligne: val.enligne, ts: Date.now() }));
+    mem.set('cnam-gdr-compteur2', JSON.stringify({ vues: val.vues, personnes: val.personnes, enligne: val.enligne, ts: Date.now() }));
     afficher();
   }
 
@@ -95,8 +95,8 @@
   // ---------- vues et personnes
   (moi ? essayer(() => get('vues')) : compter('vues'))
     .then((v) => { val.vues = v; aJour(); }).catch(() => {});
-  const nouveau = !moi && !mem.get('cnam-btp-visiteur');
-  (nouveau ? compter('personnes').then((v) => { mem.set('cnam-btp-visiteur', String(Date.now())); return v; }) : essayer(() => get('personnes')))
+  const nouveau = !moi && !mem.get('cnam-gdr-visiteur');
+  (nouveau ? compter('personnes').then((v) => { mem.set('cnam-gdr-visiteur', String(Date.now())); return v; }) : essayer(() => get('personnes')))
     .then((v) => { val.personnes = v; aJour(); }).catch(() => {});
 
   // ---------- en ligne
@@ -118,8 +118,8 @@
   async function majEnLigne() {
     const t = tranche();
     let cur;
-    if (!moi && document.visibilityState === 'visible' && mem.get('cnam-btp-enligne2') !== String(t)) {
-      mem.set('cnam-btp-enligne2', String(t)); // noté avant l'envoi : jamais deux signaux pour la même tranche
+    if (!moi && document.visibilityState === 'visible' && mem.get('cnam-gdr-enligne2') !== String(t)) {
+      mem.set('cnam-gdr-enligne2', String(t)); // noté avant l'envoi : jamais deux signaux pour la même tranche
       cur = await sur(signaler(t));
     } else cur = await sur(get(caseDe(t)).then((v) => nbDans(v, t)));
     const prec = await sur(get(caseDe(t - 1)).then((v) => nbDans(v, t - 1)));

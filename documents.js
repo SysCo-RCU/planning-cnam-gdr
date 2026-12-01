@@ -11,7 +11,7 @@
   };
   const lireJSON = (k, def) => { try { return JSON.parse(mem.get(k) || '') ?? def; } catch { return def; } };
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const CLE_SECRET = 'planning-cnam-btp:cle-sondages', CLE_MIENS = 'planning-cnam-btp:mes-docs', CLE_CODE = 'planning-cnam-btp:code-docs';
+  const CLE_SECRET = 'planning-cnam-gdr:cle-sondages', CLE_MIENS = 'planning-cnam-gdr:mes-docs', CLE_CODE = 'planning-cnam-gdr:code-docs';
   const MAX_DEFAUT = 20 * 1024 * 1024;
   const EXT = ['pdf', 'doc', 'docx', 'xls', 'xlsx', 'ppt', 'pptx', 'odt', 'ods', 'odp', 'rtf', 'txt', 'csv', 'md',
     'png', 'jpg', 'jpeg', 'gif', 'webp', 'heic', 'py', 'm', 'ipynb', 'mat', 'dwg', 'dxf', 'step', 'stp'];
@@ -149,7 +149,7 @@
       if (!code) { err.textContent = erreur('code'); f.codepromo.focus(); return; }
       bouton.disabled = true; err.textContent = '';
       const auteur = f.auteur.value.trim();
-      if (auteur) mem.set('planning-cnam-btp:prenom', auteur);
+      if (auteur) mem.set('planning-cnam-gdr:prenom', auteur);
       let reussis = 0;
       for (const x of aEnvoyer) {
         x.etat = 'en'; x.texte = tx('préparation…', 'preparing…'); afficher();
@@ -173,7 +173,7 @@
       if (reussis === aEnvoyer.length) setTimeout(() => { if (zone.contains(f)) { formOuvert = false; zone.innerHTML = ''; majBouton(); } }, 1200);
     };
     f.codepromo.value = mem.get(CLE_CODE) || '';
-    const prenom = mem.get('planning-cnam-btp:prenom');
+    const prenom = mem.get('planning-cnam-gdr:prenom');
     if (prenom) f.auteur.value = prenom;
   }
   function majBouton() {

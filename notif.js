@@ -4,7 +4,7 @@
 (() => {
   const html = document.documentElement;
   const tx = (fr, en) => (html.lang === 'en' ? en : fr);
-  const CLE_VU = 'planning-cnam-btp:notif-vue';
+  const CLE_VU = 'planning-cnam-gdr:notif-vue';
   const mem = {
     get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
     set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* stockage indisponible */ } },

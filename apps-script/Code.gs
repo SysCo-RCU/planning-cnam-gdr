@@ -10,7 +10,7 @@
 // Les sondages terminés depuis plus de 7 jours sont effacés automatiquement.
 //
 // DOCUMENTS DE LA PROMO
-// - Liste les documents (GET ?docs=1) : fichiers du dossier Drive « Planning Cnam BTP – Documents de la promo ».
+// - Liste les documents (GET ?docs=1) : fichiers du dossier Drive « Planning Cnam Gestion des risques – Documents de la promo ».
 // - Dépose un document (POST {a:'deposer', code, nom, type, b64, auteur, cle}) : il faut le code
 //   de la promo. Seule son empreinte est gardée, dans la propriété du script « docs_code ».
 // - Retire un document (POST {a:'retirer', id, cle}) : seul l'appareil qui l'a déposé
@@ -24,7 +24,7 @@ const MAX_OUVERTS = 30;          // sondages ouverts en même temps, au total
 const MAX_PAR_PERSONNE = 5;      // sondages ouverts par appareil
 const MAX_CREATIONS_HEURE = 5;   // créations par appareil et par heure
 
-const DOCS_DOSSIER = 'Planning Cnam BTP – Documents de la promo';
+const DOCS_DOSSIER = 'Planning Cnam Gestion des risques – Documents de la promo';
 const DOCS_MAX_OCTETS = 20 * 1024 * 1024;   // 20 Mo par fichier
 const DOCS_MAX_FICHIERS = 300;              // fichiers dans le dossier, au total
 const DOCS_MAX_TOTAL = 2 * 1024 * 1024 * 1024; // 2 Go au total dans le dossier
