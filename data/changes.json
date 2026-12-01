@@ -1,1 +1,1687 @@
-[]
+[
+  {
+    "at": "2026-12-01T14:45:59.962Z",
+    "changes": [
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-11-30T09:00|USR24J|",
+          "date": "2026-11-30",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24J",
+          "title": "",
+          "type": "TPAE",
+          "room": "Distanciel",
+          "teacher": "Mme ZNATY Sylvie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-11-30T13:30|USR24N|",
+          "date": "2026-11-30",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24N",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M CORNU Damien",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-01T09:00|USR24J|",
+          "date": "2026-12-01",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24J",
+          "title": "",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "Mme ZNATY Sylvie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-01T13:30|USR24H|",
+          "date": "2026-12-01",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24H",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 106",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-02T09:00|USR248|Chimie",
+          "date": "2026-12-02",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-02T09:00|USR24H|Evaluation quantitative des risques sanitaires (EQRS)",
+          "date": "2026-12-02",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24H",
+          "title": "Evaluation quantitative des risques sanitaires (EQRS)",
+          "type": "Cours",
+          "room": "Salle 107",
+          "teacher": "M VIN Benjamin",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-02T13:30|USR24N|",
+          "date": "2026-12-02",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24N",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 107",
+          "teacher": "M CORNU Damien",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-02T13:30|USR248|Chimie",
+          "date": "2026-12-02",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-03T13:30|USR24Q|",
+          "date": "2026-12-03",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24Q",
+          "title": "",
+          "type": "Cours mutualisé",
+          "room": "Distanciel",
+          "teacher": "M MULLER Alain",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-03T13:30|USR248|Chimie",
+          "date": "2026-12-03",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-04T09:00|USR24H|Evaluation quantitative des risques sanitaires (EQRS)",
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24H",
+          "title": "Evaluation quantitative des risques sanitaires (EQRS)",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "M VIN Benjamin",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-04T13:30|USR24N|",
+          "date": "2026-12-04",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24N",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "M CORNU Damien",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-07T09:00|USR24K|Innovation et Intelligence stragétique",
+          "date": "2026-12-07",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Transitions",
+          "room": "Salle 201",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-07T09:00|USR24K|Innovation et Intelligence stragétique#2",
+          "date": "2026-12-07",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 01",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-07T13:30|USR24K|Innovation et Intelligence stragétique",
+          "date": "2026-12-07",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Transitions",
+          "room": "Salle 201",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-07T13:30|USR24K|Innovation et Intelligence stragétique#2",
+          "date": "2026-12-07",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Transitions",
+          "room": "Salle 01",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-08T09:00|USR24K|",
+          "date": "2026-12-08",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Cours Transition",
+          "room": "Salle 201",
+          "teacher": "M CLAIRE Johan",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-08T13:30|USR24K|",
+          "date": "2026-12-08",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "Cours Transition",
+          "room": "Salle 106",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-08T13:30|USR24K|#2",
+          "date": "2026-12-08",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "Cours Transition",
+          "room": "Salle 201",
+          "teacher": "M CLAIRE Johan",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-09T13:30|USR24N|",
+          "date": "2026-12-09",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24N",
+          "title": "",
+          "type": "Examen",
+          "room": "Salle 14",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": true
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-10T09:00|USR24K|Entreprenariat Intrapreneuriat",
+          "date": "2026-12-10",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Cnamathon",
+          "room": "Salle EDA - Sciences Po - 3ème étage",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-10T13:30|USR24K|Entreprenariat Intrapreneuriat",
+          "date": "2026-12-10",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Cnamathon",
+          "room": "Salle EDA - Sciences Po - 3ème étage",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-11T09:00|USR24K|Entreprenariat Intrapreneuriat",
+          "date": "2026-12-11",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Cnamathon",
+          "room": "Salle EDA - Sciences Po - 3ème étage",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-11T13:30|USR24K|Entreprenariat Intrapreneuriat",
+          "date": "2026-12-11",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Cnamathon",
+          "room": "Salle EDA - Sciences Po - 3ème étage",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-11T09:00|USR24J|",
+          "date": "2027-01-11",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24J",
+          "title": "",
+          "type": "TPAE",
+          "room": "Distanciel",
+          "teacher": "Mme ZNATY Sylvie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-11T13:30|USR24H|",
+          "date": "2027-01-11",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24H",
+          "title": "",
+          "type": "TPAE",
+          "room": "Distanciel",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-12T09:00|USR24N|",
+          "date": "2027-01-12",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24N",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 302",
+          "teacher": "M VIN Benjamin",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-12T13:30|USR24H|",
+          "date": "2027-01-12",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24H",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 302",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-13T09:00|USR24J|",
+          "date": "2027-01-13",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24J",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 106",
+          "teacher": "Mme ZNATY Sylvie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-13T13:30|USR24H|Evaluation quantitative des risques sanitaires (EQRS)",
+          "date": "2027-01-13",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24H",
+          "title": "Evaluation quantitative des risques sanitaires (EQRS)",
+          "type": "Cours",
+          "room": "Salle 106",
+          "teacher": "M VIN Benjamin",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-14T09:00|USR24H|",
+          "date": "2027-01-14",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24H",
+          "title": "",
+          "type": "TPAE",
+          "room": "Distanciel",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-14T13:30|USR24Q|",
+          "date": "2027-01-14",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24Q",
+          "title": "",
+          "type": "Cours mutualisé",
+          "room": "Distanciel",
+          "teacher": "M MULLER Alain",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-15T09:00|USR24N|",
+          "date": "2027-01-15",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24N",
+          "title": "",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "M VIN Benjamin",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-15T13:30|USR24J|",
+          "date": "2027-01-15",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24J",
+          "title": "",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "Mme ZNATY Sylvie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-18T09:00|USR24J|",
+          "date": "2027-01-18",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24J",
+          "title": "",
+          "type": "Examen",
+          "room": "Salle 108",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": true
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-19T09:00|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-19",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 201",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-19T13:30|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-19",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 201",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-20T09:00|USR24H|",
+          "date": "2027-01-20",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24H",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-20T13:30|USR24H|",
+          "date": "2027-01-20",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24H",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-20T13:30|USR248|Chimie",
+          "date": "2027-01-20",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 303",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-21T09:00|USR24H|Epidémiologie",
+          "date": "2027-01-21",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24H",
+          "title": "Epidémiologie",
+          "type": "TPAE",
+          "room": "Distanciel",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-21T13:30|USR24Q|",
+          "date": "2027-01-21",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24Q",
+          "title": "",
+          "type": "Cours mutualisé",
+          "room": "Distanciel",
+          "teacher": "M MULLER Alain",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-21T18:00|HSE114|",
+          "date": "2027-01-21",
+          "start": "18:00",
+          "end": "20:00",
+          "code": "HSE114",
+          "title": "",
+          "type": "Examen",
+          "room": "Salle 201",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": true
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-22T09:00|USR24N|",
+          "date": "2027-01-22",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24N",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M VIN Benjamin",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-22T13:30|USR24N|",
+          "date": "2027-01-22",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24N",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M VIN Benjamin",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-25T09:00|USR24K|",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-25T09:00|USR24K|#2",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-25T09:00|USR24K|#3",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 106",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-25T13:30|USR24K|",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-25T13:30|USR24K|#2",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-25T13:30|USR24K|#3",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 106",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-26T09:00|USR24K|",
+          "date": "2027-01-26",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Cours Transition",
+          "room": "Salle 201",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-26T13:30|USR24K|",
+          "date": "2027-01-26",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "Cours Transition",
+          "room": "Salle 201",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-27T09:00|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-27",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 13",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-27T09:00|USR24K|",
+          "date": "2027-01-27",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-27T09:00|USR24K|#2",
+          "date": "2027-01-27",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-27T13:30|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 13",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-27T13:30|USR24K|Entreprenariat Intrapreneuriat",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-27T13:30|USR24K|Entreprenariat Intrapreneuriat#2",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-28T13:30|USR24Q|",
+          "date": "2027-01-28",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24Q",
+          "title": "",
+          "type": "Cours mutualisé",
+          "room": "Distanciel",
+          "teacher": "M MULLER Alain",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-29T09:00|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-29",
+          "start": "09:00",
+          "end": "14:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "TD",
+          "room": "Salle 302",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-29T09:00|USR24K|Innovation et Intelligence stragétique#2",
+          "date": "2027-01-29",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-29T09:00|USR24K|Innovation et Intelligence stragétique#3",
+          "date": "2027-01-29",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "TPAE",
+          "room": "Salle 201",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-29T13:30|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-29",
+          "start": "13:30",
+          "end": "18:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "TD",
+          "room": "Salle 302",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-29T13:30|USR24K|Innovation et Intelligence stragétique#2",
+          "date": "2027-01-29",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-29T13:30|USR24K|Innovation et Intelligence stragétique#3",
+          "date": "2027-01-29",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "TPAE",
+          "room": "Salle 201",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-02T09:00|USR248|Chimie",
+          "date": "2027-03-02",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-02T13:30|USR248|Chimie",
+          "date": "2027-03-02",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-05T09:00|USR248|Chimie",
+          "date": "2027-03-05",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-05T13:30|USR248|Chimie",
+          "date": "2027-03-05",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-08T09:00|USR24H|",
+          "date": "2027-03-08",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24H",
+          "title": "",
+          "type": "Examen",
+          "room": "Salle 108",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": true
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-08T13:30|USR24M|Démarche d'évaluation des expositions professionnelles et environnementales",
+          "date": "2027-03-08",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24M",
+          "title": "Démarche d'évaluation des expositions professionnelles et environnementales",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M OUDIN Philippe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-09T09:00|USR24P|",
+          "date": "2027-03-09",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 303",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-09T09:00|USR24P|#2",
+          "date": "2027-03-09",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 304",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-09T09:00|USR24P|#3",
+          "date": "2027-03-09",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-09T13:30|USR24P|Confrontation à la démarche de Recherche",
+          "date": "2027-03-09",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "Confrontation à la démarche de Recherche",
+          "type": "Cours Transition",
+          "room": "Salle 304",
+          "teacher": "M AL MAHMOUD Firas",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-10T09:00|USR24M|Démarche d'évaluation des expositions professionnelles et environnementales",
+          "date": "2027-03-10",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24M",
+          "title": "Démarche d'évaluation des expositions professionnelles et environnementales",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M OUDIN Philippe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-10T13:30|USR24G|",
+          "date": "2027-03-10",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24G",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-11T09:00|USR24P|Projets innovants et activités nouvelles et durables",
+          "date": "2027-03-11",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "Projets innovants et activités nouvelles et durables",
+          "type": "Cours Transition",
+          "room": "Salle 201",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-11T13:30|USR24Q|",
+          "date": "2027-03-11",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24Q",
+          "title": "",
+          "type": "Cours mutualisé",
+          "room": "Distanciel",
+          "teacher": "M MULLER Alain",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-12T09:00|USR24L|",
+          "date": "2027-03-12",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24L",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M MOULIN-RIBERPREY Yohan",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-12T13:30|USR24L|",
+          "date": "2027-03-12",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24L",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M MOULIN-RIBERPREY Yohan",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-15T13:30|USR24L|",
+          "date": "2027-03-15",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24L",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "M MOULIN-RIBERPREY Yohan",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-16T09:00|USR24P|Confrontation à la démarche de Recherche",
+          "date": "2027-03-16",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "Confrontation à la démarche de Recherche",
+          "type": "Cours Transition",
+          "room": "Salle 302",
+          "teacher": "M AL MAHMOUD Firas",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-16T13:30|USR24P|",
+          "date": "2027-03-16",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Sera affichée",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-17T09:00|USR24P|",
+          "date": "2027-03-17",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 304",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-17T09:00|USR24P|#2",
+          "date": "2027-03-17",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 303",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-17T09:00|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-17T13:30|USR24P|",
+          "date": "2027-03-17",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 304",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-17T13:30|USR24P|#2",
+          "date": "2027-03-17",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 303",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-17T13:30|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-18T09:00|UAR20Q|",
+          "date": "2027-03-18",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "UAR20Q",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M MOULET Laurent",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-18T13:30|USR24Q|",
+          "date": "2027-03-18",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24Q",
+          "title": "",
+          "type": "Cours mutualisé",
+          "room": "Distanciel",
+          "teacher": "M MULLER Alain",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-18T13:30|USR248|Chimie",
+          "date": "2027-03-18",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-19T09:00|USR24L|",
+          "date": "2027-03-19",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24L",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M MOULIN-RIBERPREY Yohan",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-19T09:00|USR248|Chimie",
+          "date": "2027-03-19",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-19T13:30|USR24L|",
+          "date": "2027-03-19",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24L",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M MOULIN-RIBERPREY Yohan",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-19T13:30|USR248|Chimie",
+          "date": "2027-03-19",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-23T09:00|USR24G|",
+          "date": "2027-03-23",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24G",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-23T13:30|USR24L|",
+          "date": "2027-03-23",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24L",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 108",
+          "teacher": "M MOULIN-RIBERPREY Yohan",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-24T09:00|USR24P|",
+          "date": "2027-03-24",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 304",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-24T09:00|USR24P|#2",
+          "date": "2027-03-24",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 303",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-24T09:00|USR24P|#3",
+          "date": "2027-03-24",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-24T13:30|USR24P|",
+          "date": "2027-03-24",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 304",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-24T13:30|USR24P|#2",
+          "date": "2027-03-24",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 303",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-24T13:30|USR24P|#3",
+          "date": "2027-03-24",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-25T09:00|USR24P|",
+          "date": "2027-03-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 304",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-25T09:00|USR24P|#2",
+          "date": "2027-03-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 303",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-25T09:00|USR24P|#3",
+          "date": "2027-03-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-25T13:30|USR24Q|",
+          "date": "2027-03-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24Q",
+          "title": "",
+          "type": "Cours mutualisé",
+          "room": "Distanciel",
+          "teacher": "M MULLER Alain",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-26T09:00|USR24L|",
+          "date": "2027-03-26",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24L",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M MOULIN-RIBERPREY Yohan",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-26T13:30|USR24L|",
+          "date": "2027-03-26",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24L",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M MOULIN-RIBERPREY Yohan",
+          "exam": false
+        }
+      }
+    ]
+  }
+]

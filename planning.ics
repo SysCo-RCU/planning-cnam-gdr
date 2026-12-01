@@ -1,4 +1,1165 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//planning-cnam//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Planning Cnam Gestion des risques
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT2H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d3819504e0ee70b63292@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261130T090000
+DTEND;TZID=Europe/Paris:20261130T123000
+SUMMARY:USR24J
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme ZNATY Sylvie\nSéance 19/24
+END:VEVENT
+BEGIN:VEVENT
+UID:ce256aa31435d8c98065@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261130T133000
+DTEND;TZID=Europe/Paris:20261130T170000
+SUMMARY:USR24N
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M CORNU Damien\nSéance 5/12
+END:VEVENT
+BEGIN:VEVENT
+UID:30cff685c7b93cd9eb6c@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261201T090000
+DTEND;TZID=Europe/Paris:20261201T123000
+SUMMARY:USR24J
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : Mme ZNATY Sylvie\nSéance 20/24
+END:VEVENT
+BEGIN:VEVENT
+UID:ffc0118290cd6c12b13b@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261201T133000
+DTEND;TZID=Europe/Paris:20261201T170000
+SUMMARY:USR24H
+LOCATION:Salle 106 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme DARDINIER Valérie\nSéance 10/20
+ \nThématique : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:8270fee30d3b39bbcb95@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261202T090000
+DTEND;TZID=Europe/Paris:20261202T123000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 8/22\nUE : S
+ ciences et techniques de l'ingénieur 2 : physique - chimie\nThématique :
+  Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:b9f576f6e04264c9c963@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261202T090000
+DTEND;TZID=Europe/Paris:20261202T123000
+SUMMARY:USR24H – Evaluation quantitative des risques sanitaires (EQRS)
+LOCATION:Salle 107 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M VIN Benjamin\nSéance 11/20\nUE : 
+ Méthodes d'analyse et de quantification des risques sanitaires 2\nThémat
+ ique : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:2b017e2ecab9901cee4d@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261202T133000
+DTEND;TZID=Europe/Paris:20261202T170000
+SUMMARY:USR24N
+LOCATION:Salle 107 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M CORNU Damien\nSéance 6/12\nThéma
+ tique : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:f47f640070f68cd7ace8@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261202T133000
+DTEND;TZID=Europe/Paris:20261202T170000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 9/22\nUE : S
+ ciences et techniques de l'ingénieur 2 : physique - chimie\nThématique :
+  Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:373023c092c2f7386174@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261203T133000
+DTEND;TZID=Europe/Paris:20261203T170000
+SUMMARY:USR24Q
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours mutualisé\nEnseignant : M MULLER Alain\nSéance 1
+ 8/74\nThématique : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:dc6d930cd652f4798171@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261203T133000
+DTEND;TZID=Europe/Paris:20261203T170000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 10/22\nUE : 
+ Sciences et techniques de l'ingénieur 2 : physique - chimie\nThématique 
+ : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:982c5bf1ea4e917a625f@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261204T090000
+DTEND;TZID=Europe/Paris:20261204T123000
+SUMMARY:USR24H – Evaluation quantitative des risques sanitaires (EQRS)
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : M VIN Benjamin\nSéance 12/20\nUE : M
+ éthodes d'analyse et de quantification des risques sanitaires 2\nThémati
+ que : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:01a72919c4333928ce1e@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261204T133000
+DTEND;TZID=Europe/Paris:20261204T170000
+SUMMARY:USR24N
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : M CORNU Damien\nSéance 7/12\nThémat
+ ique : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:d1e409c6259d872bb2eb@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261207T090000
+DTEND;TZID=Europe/Paris:20261207T123000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  1/33\nUE : Transitions S7\nThématique : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:b1a4686edb0a62d5690a@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261207T090000
+DTEND;TZID=Europe/Paris:20261207T123000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 01 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : M GRIFFITHS Stéphane\nS
+ éance 1/33\nUE : Transitions S7\nThématique : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:a4f5f4ad595b198ba899@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261207T133000
+DTEND;TZID=Europe/Paris:20261207T170000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  3/33\nUE : Transitions S7\nThématique : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:c33e8d18289077d7980b@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261207T133000
+DTEND;TZID=Europe/Paris:20261207T170000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 01 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  3/33\nUE : Transitions S7\nThématique : Foad HSE 114
+END:VEVENT
+BEGIN:VEVENT
+UID:a659e03b49aee1d1ae9f@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261208T090000
+DTEND;TZID=Europe/Paris:20261208T123000
+SUMMARY:USR24K
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : M CLAIRE Johan\nSéance 5
+ /33\nThématique : Lancement Sérious game
+END:VEVENT
+BEGIN:VEVENT
+UID:549967e9e95b71992259@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261208T133000
+DTEND;TZID=Europe/Paris:20261208T170000
+SUMMARY:USR24K
+LOCATION:Salle 106 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : Mme HANNA Marie\nSéance 
+ 6/33\nThématique : Lancement Sérious game
+END:VEVENT
+BEGIN:VEVENT
+UID:0dcb2f598ab1a095883d@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261208T133000
+DTEND;TZID=Europe/Paris:20261208T170000
+SUMMARY:USR24K
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : M CLAIRE Johan\nSéance 6
+ /33\nThématique : Lancement Sérious game
+END:VEVENT
+BEGIN:VEVENT
+UID:3490a3cc76afe721e914@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261209T133000
+DTEND;TZID=Europe/Paris:20261209T170000
+SUMMARY:📝 USR24N (Examen)
+LOCATION:Salle 14 – Centre de Nancy
+DESCRIPTION:Type : Examen\nEnseignant : Mme SCOLARITÉ Surveillant.e\nSéan
+ ce 8/12\nComposition en présentiel · Thématique : Exam Mr CORNU
+END:VEVENT
+BEGIN:VEVENT
+UID:355d2e9dbbf3b7ef46c9@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261210T090000
+DTEND;TZID=Europe/Paris:20261210T123000
+SUMMARY:USR24K – Entreprenariat Intrapreneuriat
+LOCATION:Salle EDA - Sciences Po - 3ème étage – Centre de Nancy
+DESCRIPTION:Type : Cnamathon\nEnseignant : Mme HANNA Marie\nSéance 8/33\nU
+ E : Transitions S7\nThématique : Exam Mr CORNU
+END:VEVENT
+BEGIN:VEVENT
+UID:1688076b9f966190bf2b@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261210T133000
+DTEND;TZID=Europe/Paris:20261210T170000
+SUMMARY:USR24K – Entreprenariat Intrapreneuriat
+LOCATION:Salle EDA - Sciences Po - 3ème étage – Centre de Nancy
+DESCRIPTION:Type : Cnamathon\nEnseignant : Mme HANNA Marie\nSéance 9/33\nU
+ E : Transitions S7\nThématique : Exam Mr CORNU
+END:VEVENT
+BEGIN:VEVENT
+UID:6d1314af8e5e6a915858@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261211T090000
+DTEND;TZID=Europe/Paris:20261211T123000
+SUMMARY:USR24K – Entreprenariat Intrapreneuriat
+LOCATION:Salle EDA - Sciences Po - 3ème étage – Centre de Nancy
+DESCRIPTION:Type : Cnamathon\nEnseignant : Mme HANNA Marie\nSéance 10/33\n
+ UE : Transitions S7\nThématique : Exam Mr CORNU
+END:VEVENT
+BEGIN:VEVENT
+UID:578145f1c0509d2fb7c8@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20261211T133000
+DTEND;TZID=Europe/Paris:20261211T170000
+SUMMARY:USR24K – Entreprenariat Intrapreneuriat
+LOCATION:Salle EDA - Sciences Po - 3ème étage – Centre de Nancy
+DESCRIPTION:Type : Cnamathon\nEnseignant : Mme HANNA Marie\nSéance 11/33\n
+ UE : Transitions S7\nThématique : Exam Mr CORNU
+END:VEVENT
+BEGIN:VEVENT
+UID:334f3180e5bf6257079b@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270111T090000
+DTEND;TZID=Europe/Paris:20270111T123000
+SUMMARY:USR24J
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme ZNATY Sylvie\nSéance 21/24\nThé
+ matique : Exam Mr CORNU
+END:VEVENT
+BEGIN:VEVENT
+UID:164ab6242a57d184d12e@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270111T133000
+DTEND;TZID=Europe/Paris:20270111T170000
+SUMMARY:USR24H
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme SCOLARITÉ Surveillant.e\nSéance
+  13/20\nThématique : FOAD HSE114
+END:VEVENT
+BEGIN:VEVENT
+UID:47c44eb67b955833dc87@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270112T090000
+DTEND;TZID=Europe/Paris:20270112T123000
+SUMMARY:USR24N
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M VIN Benjamin\nSéance 9/12\nThéma
+ tique : Pratique de L'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:f892915237163b11cf5b@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270112T133000
+DTEND;TZID=Europe/Paris:20270112T170000
+SUMMARY:USR24H
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme DARDINIER Valérie\nSéance 14/20
+ \nThématique : FOAD HSE114
+END:VEVENT
+BEGIN:VEVENT
+UID:cd493aafdf9a0b921d36@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270113T090000
+DTEND;TZID=Europe/Paris:20270113T123000
+SUMMARY:USR24J
+LOCATION:Salle 106 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme ZNATY Sylvie\nSéance 22/24\nThé
+ matique : FOAD HSE114
+END:VEVENT
+BEGIN:VEVENT
+UID:3e85b5b1546cade11bea@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270113T133000
+DTEND;TZID=Europe/Paris:20270113T170000
+SUMMARY:USR24H – Evaluation quantitative des risques sanitaires (EQRS)
+LOCATION:Salle 106 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M VIN Benjamin\nSéance 15/20\nUE : 
+ Méthodes d'analyse et de quantification des risques sanitaires 2\nThémat
+ ique : FOAD HSE114
+END:VEVENT
+BEGIN:VEVENT
+UID:c32ab911f1d2616ab710@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270114T090000
+DTEND;TZID=Europe/Paris:20270114T123000
+SUMMARY:USR24H
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme DARDINIER Valérie\nSéance 16/20
+ \nThématique : FOAD HSE
+END:VEVENT
+BEGIN:VEVENT
+UID:0535ec7c10dc8b203842@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270114T133000
+DTEND;TZID=Europe/Paris:20270114T170000
+SUMMARY:USR24Q
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours mutualisé\nEnseignant : M MULLER Alain\nSéance 2
+ 1/74\nThématique : FOAD HSE
+END:VEVENT
+BEGIN:VEVENT
+UID:61da13231c1ae4b83992@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270115T090000
+DTEND;TZID=Europe/Paris:20270115T123000
+SUMMARY:USR24N
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M VIN Benjamin\nSéance 10/12\nThém
+ atique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:604666c7e1b381b30f1a@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270115T133000
+DTEND;TZID=Europe/Paris:20270115T170000
+SUMMARY:USR24J
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : Mme ZNATY Sylvie\nSéance 23/24\nTh
+ ématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:7da0a952e073204e2453@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270118T090000
+DTEND;TZID=Europe/Paris:20270118T123000
+SUMMARY:📝 USR24J (Examen)
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Examen\nEnseignant : Mme SCOLARITÉ Surveillant.e\nSéan
+ ce 24/24\nComposition en présentiel · Thématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:d6462c8f485cefadcf3d@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270119T090000
+DTEND;TZID=Europe/Paris:20270119T123000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : Mme HANNA Marie\nSéance 
+ 12/33\nUE : Transitions S7\nThématique : INNOVATION Restitution de l’ex
+ ploration & atelier Attributs®
+END:VEVENT
+BEGIN:VEVENT
+UID:31837b5ab2bb4fc3a040@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270119T133000
+DTEND;TZID=Europe/Paris:20270119T170000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : Mme HANNA Marie\nSéance 
+ 13/33\nUE : Transitions S7\nThématique : INNOVATION Restitution de l’ex
+ ploration & atelier Attributs®
+END:VEVENT
+BEGIN:VEVENT
+UID:cc4ba20b2502484287d0@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270120T090000
+DTEND;TZID=Europe/Paris:20270120T123000
+SUMMARY:USR24H
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme DARDINIER Valérie\nSéance 17/20
+ \nThématique : FOAD HSE114
+END:VEVENT
+BEGIN:VEVENT
+UID:5ca80378dda42781873e@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270120T133000
+DTEND;TZID=Europe/Paris:20270120T170000
+SUMMARY:USR24H
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme DARDINIER Valérie\nSéance 18/20
+ \nThématique : FOAD HSE114
+END:VEVENT
+BEGIN:VEVENT
+UID:a2c6ab0ba0e235e20fcd@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270120T133000
+DTEND;TZID=Europe/Paris:20270120T170000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 303 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 11/22\nUE : 
+ Sciences et techniques de l'ingénieur 2 : physique - chimie\nThématique 
+ : FOAD HSE114
+END:VEVENT
+BEGIN:VEVENT
+UID:e356a678483dc55562bf@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270121T090000
+DTEND;TZID=Europe/Paris:20270121T123000
+SUMMARY:USR24H – Epidémiologie
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme DARDINIER Valérie\nSéance 19/20
+ \nUE : Méthodes d'analyse et de quantification des risques sanitaires 2\n
+ Thématique : Exam FOAD HSE114 Epidémiologie · de 18h à 20h
+END:VEVENT
+BEGIN:VEVENT
+UID:08a24ddb421a33677824@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270121T133000
+DTEND;TZID=Europe/Paris:20270121T170000
+SUMMARY:USR24Q
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours mutualisé\nEnseignant : M MULLER Alain\nSéance 2
+ 4/74\nThématique : Exam FOAD HSE114 Epidémiologie · de 18h à 20h
+END:VEVENT
+BEGIN:VEVENT
+UID:bf86f8353403028bb4f1@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270121T180000
+DTEND;TZID=Europe/Paris:20270121T200000
+SUMMARY:📝 HSE114 (Examen)
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Examen\nEnseignant : Mme SCOLARITÉ Surveillant.e\nSéan
+ ce 1/4\nComposition en présentiel · Thématique : Exam FOAD HSE114 Epid
+ émiologie · de 18h à 20h
+END:VEVENT
+BEGIN:VEVENT
+UID:d480f3e96db36e7df6fc@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270122T090000
+DTEND;TZID=Europe/Paris:20270122T123000
+SUMMARY:USR24N
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M VIN Benjamin\nSéance 11/12\nThém
+ atique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:0c7bf13ef10bf04c917d@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270122T133000
+DTEND;TZID=Europe/Paris:20270122T170000
+SUMMARY:USR24N
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M VIN Benjamin\nSéance 12/12\nThém
+ atique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:883690fbc1166db7aa0d@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270125T090000
+DTEND;TZID=Europe/Paris:20270125T123000
+SUMMARY:USR24K
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : Mme EN COURS RECRUTEMENT ENSEI
+ GNANT\nSéance 14/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:c0ada5e9d8710d61949f@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270125T090000
+DTEND;TZID=Europe/Paris:20270125T123000
+SUMMARY:USR24K
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : Mme EN COURS RECRUTEMENT ENSEI
+ GNANT\nSéance 14/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:94e6ecb428551cdefc84@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270125T090000
+DTEND;TZID=Europe/Paris:20270125T123000
+SUMMARY:USR24K
+LOCATION:Salle 106 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme EN COURS RECRUTEMENT ENSEIGNANT\n
+ Séance 14/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:8b90128d944433fb4219@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270125T133000
+DTEND;TZID=Europe/Paris:20270125T170000
+SUMMARY:USR24K
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : Mme EN COURS RECRUTEMENT ENSEI
+ GNANT\nSéance 17/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:f61ccab00216de60c4b3@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270125T133000
+DTEND;TZID=Europe/Paris:20270125T170000
+SUMMARY:USR24K
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : Mme EN COURS RECRUTEMENT ENSEI
+ GNANT\nSéance 17/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:6d6b147e8c1ba3126f1e@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270125T133000
+DTEND;TZID=Europe/Paris:20270125T170000
+SUMMARY:USR24K
+LOCATION:Salle 106 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme EN COURS RECRUTEMENT ENSEIGNANT\n
+ Séance 17/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:86831ee9a718d337f9e7@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270126T090000
+DTEND;TZID=Europe/Paris:20270126T123000
+SUMMARY:USR24K
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : Mme HANNA Marie\nSéance 
+ 20/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:ced30582fa1a5664d2a2@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270126T133000
+DTEND;TZID=Europe/Paris:20270126T170000
+SUMMARY:USR24K
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : Mme HANNA Marie\nSéance 
+ 21/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:8727e6baa8a6d2ef1ee5@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270127T090000
+DTEND;TZID=Europe/Paris:20270127T123000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 13 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : M GARENC Philippe\nSéanc
+ e 22/33\nUE : Transitions S7\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:6948e03322e5e69911a4@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270127T090000
+DTEND;TZID=Europe/Paris:20270127T123000
+SUMMARY:USR24K
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  22/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:8448fbf7503aae118f93@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270127T090000
+DTEND;TZID=Europe/Paris:20270127T123000
+SUMMARY:USR24K
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  22/33\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:c9160ca75ea5030dcc56@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270127T133000
+DTEND;TZID=Europe/Paris:20270127T170000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 13 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : M GARENC Philippe\nSéanc
+ e 25/33\nUE : Transitions S7\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:06fa59d91c0dec5c5ae0@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270127T133000
+DTEND;TZID=Europe/Paris:20270127T170000
+SUMMARY:USR24K – Entreprenariat Intrapreneuriat
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  25/33\nUE : Transitions S7\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:65462f0a38fb280acf05@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270127T133000
+DTEND;TZID=Europe/Paris:20270127T170000
+SUMMARY:USR24K – Entreprenariat Intrapreneuriat
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  25/33\nUE : Transitions S7\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:8b416b3293ac5cfa0e04@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270128T133000
+DTEND;TZID=Europe/Paris:20270128T170000
+SUMMARY:USR24Q
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours mutualisé\nEnseignant : M MULLER Alain\nSéance 2
+ 7/74\nThématique : Pratique de l'EQRS
+END:VEVENT
+BEGIN:VEVENT
+UID:08a2590f611dce16bd69@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270129T090000
+DTEND;TZID=Europe/Paris:20270129T140000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : TD\nEnseignant : Mme HANNA Marie\nSéance 30/33\nUE : Tr
+ ansitions S7\nThématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:2c257d0899020903e5ec@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270129T090000
+DTEND;TZID=Europe/Paris:20270129T123000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme EN COURS RECRUTEMENT ENSEIGNANT\n
+ Séance 28/33\nUE : Transitions S7\nThématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:341a655374e19352fd0c@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270129T090000
+DTEND;TZID=Europe/Paris:20270129T123000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme EN COURS RECRUTEMENT ENSEIGNANT\n
+ Séance 28/33\nUE : Transitions S7\nThématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:0ad96a44cdf791e8248e@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270129T133000
+DTEND;TZID=Europe/Paris:20270129T183000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : TD\nEnseignant : Mme HANNA Marie\nSéance 33/33\nUE : Tr
+ ansitions S7\nThématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:f01e663412f480a58408@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270129T133000
+DTEND;TZID=Europe/Paris:20270129T170000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme EN COURS RECRUTEMENT ENSEIGNANT\n
+ Séance 31/33\nUE : Transitions S7\nThématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:f9181b8ac77a225681f3@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270129T133000
+DTEND;TZID=Europe/Paris:20270129T170000
+SUMMARY:USR24K – Innovation et Intelligence stragétique
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme EN COURS RECRUTEMENT ENSEIGNANT\n
+ Séance 31/33\nUE : Transitions S7\nThématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:e718da3024b4ec075fce@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270302T090000
+DTEND;TZID=Europe/Paris:20270302T123000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 14 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 12/22\nUE : 
+ Sciences et techniques de l'ingénieur 2 : physique - chimie\nThématique 
+ : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:c99703c5418c256008d6@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270302T133000
+DTEND;TZID=Europe/Paris:20270302T170000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 14 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 13/22\nUE : 
+ Sciences et techniques de l'ingénieur 2 : physique - chimie\nThématique 
+ : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:e5048772dcbf9db01f17@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270305T090000
+DTEND;TZID=Europe/Paris:20270305T123000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 14 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 14/22\nUE : 
+ Sciences et techniques de l'ingénieur 2 : physique - chimie\nThématique 
+ : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:f34594ac297ac98456c5@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270305T133000
+DTEND;TZID=Europe/Paris:20270305T170000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 14 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 15/22\nUE : 
+ Sciences et techniques de l'ingénieur 2 : physique - chimie\nThématique 
+ : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:cf449030617a58a9d8a4@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270308T090000
+DTEND;TZID=Europe/Paris:20270308T123000
+SUMMARY:📝 USR24H (Examen)
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Examen\nEnseignant : Mme SCOLARITÉ Surveillant.e\nSéan
+ ce 20/20\nComposition en présentiel · Thématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:03b94e43625d6fbde1e9@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270308T133000
+DTEND;TZID=Europe/Paris:20270308T170000
+SUMMARY:USR24M – Démarche d'évaluation des expositions professionnelles
+  et environnementales
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M OUDIN Philippe\nSéance 1/11\nUE :
+  Méthodes d'analyse et de quantification des risques sanitaires 3\nThéma
+ tique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:63833283e0ac118ed8fe@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270309T090000
+DTEND;TZID=Europe/Paris:20270309T123000
+SUMMARY:USR24P
+LOCATION:Salle 303 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  1/44\nThématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:7e81b041943ffc22f863@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270309T090000
+DTEND;TZID=Europe/Paris:20270309T123000
+SUMMARY:USR24P
+LOCATION:Salle 304 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  1/44\nThématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:6f421d9510f61c7ce530@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270309T090000
+DTEND;TZID=Europe/Paris:20270309T123000
+SUMMARY:USR24P
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  1/44\nThématique : Bilan S1
+END:VEVENT
+BEGIN:VEVENT
+UID:5ce51a9ee6ad69d24b38@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270309T133000
+DTEND;TZID=Europe/Paris:20270309T170000
+SUMMARY:USR24P – Confrontation à la démarche de Recherche
+LOCATION:Salle 304 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : M AL MAHMOUD Firas\nSéan
+ ce 4/44\nUE : Transitions S8\nThématique : Uniquement pour les ING74 A2
+END:VEVENT
+BEGIN:VEVENT
+UID:04f65e9dec38c32d9471@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270310T090000
+DTEND;TZID=Europe/Paris:20270310T123000
+SUMMARY:USR24M – Démarche d'évaluation des expositions professionnelles
+  et environnementales
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M OUDIN Philippe\nSéance 2/11\nUE :
+  Méthodes d'analyse et de quantification des risques sanitaires 3\nThéma
+ tique : Uniquement pour les ING74 A2
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb0bd03e9cf29b892b4@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270310T133000
+DTEND;TZID=Europe/Paris:20270310T170000
+SUMMARY:USR24G
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme DARDINIER Valérie\nSéance 3/7\n
+ Thématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:ea83c15b23aa457954a9@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270311T090000
+DTEND;TZID=Europe/Paris:20270311T123000
+SUMMARY:USR24P – Projets innovants et activités nouvelles et durables
+LOCATION:Salle 201 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : Mme HANNA Marie\nSéance 
+ 5/44\nUE : Transitions S8\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:dd101a01b849218d5fe0@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270311T133000
+DTEND;TZID=Europe/Paris:20270311T170000
+SUMMARY:USR24Q
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours mutualisé\nEnseignant : M MULLER Alain\nSéance 3
+ 0/74\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:2724d968bed7380d88b2@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270312T090000
+DTEND;TZID=Europe/Paris:20270312T123000
+SUMMARY:USR24L
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M MOULIN-RIBERPREY Yohan\nSéance 1/
+ 12\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:db882c7da7aeba72c723@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270312T133000
+DTEND;TZID=Europe/Paris:20270312T170000
+SUMMARY:USR24L
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M MOULIN-RIBERPREY Yohan\nSéance 2/
+ 12\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:4b275b8a722c2d9dbbb4@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270315T133000
+DTEND;TZID=Europe/Paris:20270315T170000
+SUMMARY:USR24L
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : M MOULIN-RIBERPREY Yohan\nSéance 3/1
+ 2\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:6da5723f28d6faae69f2@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270316T090000
+DTEND;TZID=Europe/Paris:20270316T123000
+SUMMARY:USR24P – Confrontation à la démarche de Recherche
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Cours Transition\nEnseignant : M AL MAHMOUD Firas\nSéan
+ ce 6/44\nUE : Transitions S8\nThématique : Uniquement pour les ING74 A2
+END:VEVENT
+BEGIN:VEVENT
+UID:7204074553d7839f3024@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270316T133000
+DTEND;TZID=Europe/Paris:20270316T170000
+SUMMARY:USR24P
+LOCATION:Sera affichée – Centre de Metz
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  7/44\nThématique : IRT M2P METZ
+END:VEVENT
+BEGIN:VEVENT
+UID:53e7fd022d2845ec0c8c@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270317T090000
+DTEND;TZID=Europe/Paris:20270317T123000
+SUMMARY:USR24P
+LOCATION:Salle 304 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  8/44\nThématique : IRT M2P METZ
+END:VEVENT
+BEGIN:VEVENT
+UID:81afd2cfd694e655071f@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270317T090000
+DTEND;TZID=Europe/Paris:20270317T123000
+SUMMARY:USR24P
+LOCATION:Salle 303 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  8/44\nThématique : IRT M2P METZ
+END:VEVENT
+BEGIN:VEVENT
+UID:6dd30e6a2e7418e779ca@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270317T090000
+DTEND;TZID=Europe/Paris:20270317T123000
+SUMMARY:USR24P
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  8/44\nThématique : IRT M2P METZ
+END:VEVENT
+BEGIN:VEVENT
+UID:4ae19a5a8028ea1ea03b@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270317T133000
+DTEND;TZID=Europe/Paris:20270317T170000
+SUMMARY:USR24P
+LOCATION:Salle 304 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  11/44\nThématique : IRT M2P METZ
+END:VEVENT
+BEGIN:VEVENT
+UID:558aaa471847d36d6314@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270317T133000
+DTEND;TZID=Europe/Paris:20270317T170000
+SUMMARY:USR24P
+LOCATION:Salle 303 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  11/44\nThématique : IRT M2P METZ
+END:VEVENT
+BEGIN:VEVENT
+UID:5843b785e565d2aa2350@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270317T133000
+DTEND;TZID=Europe/Paris:20270317T170000
+SUMMARY:USR24P
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  11/44\nThématique : IRT M2P METZ
+END:VEVENT
+BEGIN:VEVENT
+UID:cadd07dc48e561629bc2@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270318T090000
+DTEND;TZID=Europe/Paris:20270318T123000
+SUMMARY:UAR20Q
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M MOULET Laurent\nSéance 1/2\nThém
+ atique : Rapport d'innovation
+END:VEVENT
+BEGIN:VEVENT
+UID:f00fb5ca15671a981163@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270318T133000
+DTEND;TZID=Europe/Paris:20270318T170000
+SUMMARY:USR24Q
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours mutualisé\nEnseignant : M MULLER Alain\nSéance 3
+ 3/74\nThématique : Rapport d'innovation
+END:VEVENT
+BEGIN:VEVENT
+UID:e28deb91bf997d84c08e@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270318T133000
+DTEND;TZID=Europe/Paris:20270318T170000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 14 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 16/22\nUE : 
+ Sciences et techniques de l'ingénieur 2 : physique - chimie\nThématique 
+ : Rapport d'innovation
+END:VEVENT
+BEGIN:VEVENT
+UID:ad315dfecc453e96ed04@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270319T090000
+DTEND;TZID=Europe/Paris:20270319T123000
+SUMMARY:USR24L
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M MOULIN-RIBERPREY Yohan\nSéance 4/
+ 12\nThématique : Rapport d'innovation
+END:VEVENT
+BEGIN:VEVENT
+UID:d760abd66f8612384d84@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270319T090000
+DTEND;TZID=Europe/Paris:20270319T123000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 14 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 17/22\nUE : 
+ Sciences et techniques de l'ingénieur 2 : physique - chimie\nThématique 
+ : Rapport d'innovation
+END:VEVENT
+BEGIN:VEVENT
+UID:8e0f53aa24bb750c0b87@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270319T133000
+DTEND;TZID=Europe/Paris:20270319T170000
+SUMMARY:USR24L
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M MOULIN-RIBERPREY Yohan\nSéance 5/
+ 12\nThématique : Rapport d'innovation
+END:VEVENT
+BEGIN:VEVENT
+UID:c51ebcd4f32d53cd2776@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270319T133000
+DTEND;TZID=Europe/Paris:20270319T170000
+SUMMARY:USR248 – Chimie
+LOCATION:Salle 14 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M HEBRANT Marc\nSéance 18/22\nUE : 
+ Sciences et techniques de l'ingénieur 2 : physique - chimie\nThématique 
+ : Rapport d'innovation
+END:VEVENT
+BEGIN:VEVENT
+UID:e1cf9edda9a5b8fc4f1a@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270323T090000
+DTEND;TZID=Europe/Paris:20270323T123000
+SUMMARY:USR24G
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : Mme DARDINIER Valérie\nSéance 4/7\n
+ Thématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:5d8ac129f09006b41b5c@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270323T133000
+DTEND;TZID=Europe/Paris:20270323T170000
+SUMMARY:USR24L
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : TPAE\nEnseignant : M MOULIN-RIBERPREY Yohan\nSéance 6/1
+ 2\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:132dec56ba8ea255940b@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270324T090000
+DTEND;TZID=Europe/Paris:20270324T123000
+SUMMARY:USR24P
+LOCATION:Salle 304 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  14/44\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:7987d641d51bca8b98cd@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270324T090000
+DTEND;TZID=Europe/Paris:20270324T123000
+SUMMARY:USR24P
+LOCATION:Salle 303 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  14/44\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:3477290be0b583b82595@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270324T090000
+DTEND;TZID=Europe/Paris:20270324T123000
+SUMMARY:USR24P
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  14/44\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:413cf3d82ed2f7401cb5@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270324T133000
+DTEND;TZID=Europe/Paris:20270324T170000
+SUMMARY:USR24P
+LOCATION:Salle 304 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  17/44\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:ea579717da9c8a30fe4f@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270324T133000
+DTEND;TZID=Europe/Paris:20270324T170000
+SUMMARY:USR24P
+LOCATION:Salle 303 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  17/44\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:42489ff8e4a9b6920aef@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270324T133000
+DTEND;TZID=Europe/Paris:20270324T170000
+SUMMARY:USR24P
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  17/44\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:b4fdb0bd46ebb6f9a758@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270325T090000
+DTEND;TZID=Europe/Paris:20270325T123000
+SUMMARY:USR24P
+LOCATION:Salle 304 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  20/44\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:ff7887bcf8a54eb810ab@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270325T090000
+DTEND;TZID=Europe/Paris:20270325T123000
+SUMMARY:USR24P
+LOCATION:Salle 303 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  20/44\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:c4aec948d35020450702@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270325T090000
+DTEND;TZID=Europe/Paris:20270325T123000
+SUMMARY:USR24P
+LOCATION:Salle 302 – Centre de Nancy
+DESCRIPTION:Type : Transitions\nEnseignant : M GRIFFITHS Stéphane\nSéance
+  20/44\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:3949a6c37cc83babae3a@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270325T133000
+DTEND;TZID=Europe/Paris:20270325T170000
+SUMMARY:USR24Q
+LOCATION:Distanciel – Centre de Nancy
+DESCRIPTION:Type : Cours mutualisé\nEnseignant : M MULLER Alain\nSéance 3
+ 6/74\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:e2e77c01dc42e6072686@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270326T090000
+DTEND;TZID=Europe/Paris:20270326T123000
+SUMMARY:USR24L
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M MOULIN-RIBERPREY Yohan\nSéance 7/
+ 12\nThématique : FOAD UTC701
+END:VEVENT
+BEGIN:VEVENT
+UID:e4b230f02a0805c28686@planning-cnam-gdr
+DTSTAMP:20261201T144559Z
+DTSTART;TZID=Europe/Paris:20270326T133000
+DTEND;TZID=Europe/Paris:20270326T170000
+SUMMARY:USR24L
+LOCATION:Salle 108 – Centre de Nancy
+DESCRIPTION:Type : Cours\nEnseignant : M MOULIN-RIBERPREY Yohan\nSéance 8/
+ 12\nThématique : FOAD UTC701
+END:VEVENT
 END:VCALENDAR
