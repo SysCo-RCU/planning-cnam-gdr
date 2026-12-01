@@ -1,0 +1,33 @@
+name: Fix GDR calendrier (passage unique)
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-gdr2.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Installer PDF GDR, corriger libelles, retirer calendrier BTP
+        run: |
+          if [ -f calendrier.pdf.pdf ]; then mv -f calendrier.pdf.pdf calendrier.pdf; fi
+          sed -i 's/ING7400A/ING7000A/g' pdfvue.js mentions-legales.html
+          sed -i 's#2025/2028#2025/2026#g' mentions-legales.html
+          sed -i 's/2025-2028/2025-2026/g' mentions-legales.html
+          git rm -q --ignore-unmatch data/calendrier.json || true
+          grep -rn 'ING7400A' --exclude-dir=.github --exclude-dir=.git . || echo "ok: plus aucun ING7400A"
+      - name: Commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "rien a committer"; else
+            git commit -m "PDF calendrier GDR + libelles ING7000A + retrait calendrier BTP"
+            git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
+          fi
