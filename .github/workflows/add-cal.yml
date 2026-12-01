@@ -1,0 +1,37 @@
+name: Ajouter calendrier GDR (passage unique)
+on:
+  push:
+    paths:
+      - '.github/workflows/add-cal.yml'
+permissions:
+  contents: write
+jobs:
+  addcal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+      - name: Installer pdfplumber
+        run: pip install --quiet pdfplumber
+      - name: Generer data/calendrier.json depuis calendrier.pdf
+        run: |
+          echo 'aW1wb3J0IHBkZnBsdW1iZXIsIGpzb24sIGRhdGV0aW1lLCB1bmljb2RlZGF0YQpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBkZWZhdWx0ZGljdApkZWYgbm9ybShzKToKICAgIHM9dW5pY29kZWRhdGEubm9ybWFsaXplKCdORkQnLHMpCiAgICByZXR1cm4gJycuam9pbihjIGZvciBjIGluIHMgaWYgdW5pY29kZWRhdGEuY2F0ZWdvcnkoYykhPSdNbicpLmxvd2VyKCkKTU9OVEhOVU09eydzZXB0Jzo5LCdvY3QnOjEwLCdub3YnOjExLCdkZWMnOjEyLCdqYW52JzoxLCdmZXZyJzoyLCdtYXJzJzozLCdhdnInOjQsJ21haSc6NSwnanVpbic6NiwnanVpbCc6NywnYW91dCc6OH0KZGVmIGNvbHNfZm9yKHN5KToKICAgIHJlcz1bKCdzZXB0JyxzeSksKCdvY3QnLHN5KSwoJ25vdicsc3kpLCgnZGVjJyxzeSldCiAgICBmb3IgbSBpbiBbJ2phbnYnLCdmZXZyJywnbWFycycsJ2F2cicsJ21haScsJ2p1aW4nLCdqdWlsJywnYW91dCcsJ3NlcHQnXTogcmVzLmFwcGVuZCgobSxzeSsxKSkKICAgIHJldHVybiByZXMKUEFHRVM9W2NvbHNfZm9yKDIwMjUpLGNvbHNfZm9yKDIwMjYpLGNvbHNfZm9yKDIwMjcpXQpTVEFUPXsnY25hbSc6J2NuYW0nLCdlbnQnOidlbnQnLCdmZXJpZSc6J2ZlcmllJywnZmVyaWVyJzonZmVyaWUnLCdmZXJlcic6J2ZlcmllJ30KRE9XPXsnbHVuJzowLCdtYXInOjEsJ21lcic6MiwnamV1JzozLCd2ZW4nOjQsJ3NhbSc6NSwnZGltJzo2fQpqb3Vycz17fQp3aXRoIHBkZnBsdW1iZXIub3BlbignY2FsZW5kcmllci5wZGYnKSBhcyBwZGY6CiAgICBmb3IgcGkscGFnZSBpbiBlbnVtZXJhdGUocGRmLnBhZ2VzKToKICAgICAgICBpZiBwaT49bGVuKFBBR0VTKTogYnJlYWsKICAgICAgICBjb2xzPVBBR0VTW3BpXQogICAgICAgIHdvcmRzPXBhZ2UuZXh0cmFjdF93b3Jkcyh1c2VfdGV4dF9mbG93PUZhbHNlLCBrZWVwX2JsYW5rX2NoYXJzPUZhbHNlKQogICAgICAgIG13PVt3IGZvciB3IGluIHdvcmRzIGlmIG5vcm0od1sndGV4dCddKS5zdHJpcCgnLicpIGluIE1PTlRITlVNXQogICAgICAgIGJ5cm93PWRlZmF1bHRkaWN0KGxpc3QpCiAgICAgICAgZm9yIHcgaW4gbXc6IGJ5cm93W3JvdW5kKHdbJ3RvcCddKV0uYXBwZW5kKHcpCiAgICAgICAgaGVhZHRvcD1tYXgoYnlyb3csa2V5PWxhbWJkYSB0OmxlbihieXJvd1t0XSkpCiAgICAgICAgaGVhZGVyPXNvcnRlZChieXJvd1toZWFkdG9wXSxrZXk9bGFtYmRhIHc6d1sneDAnXSlbOjEzXQogICAgICAgIGNlbnRlcnM9Wyh3Wyd4MCddK3dbJ3gxJ10pLzIgZm9yIHcgaW4gaGVhZGVyXQogICAgICAgIGJvdW5kcz1bKGNlbnRlcnNbaV0rY2VudGVyc1tpKzFdKS8yIGZvciBpIGluIHJhbmdlKGxlbihjZW50ZXJzKS0xKV0KICAgICAgICBkZWYgY29saW5kZXgoeCk6CiAgICAgICAgICAgIGZvciBpLGIgaW4gZW51bWVyYXRlKGJvdW5kcyk6CiAgICAgICAgICAgICAgICBpZiB4PGI6IHJldHVybiBpCiAgICAgICAgICAgIHJldHVybiBsZW4oY2VudGVycyktMQogICAgICAgIGJvZHk9W3cgZm9yIHcgaW4gd29yZHMgaWYgd1sndG9wJ10+aGVhZHRvcCszXQogICAgICAgIGJvZHkuc29ydChrZXk9bGFtYmRhIHc6d1sndG9wJ10pCiAgICAgICAgcm93cz1bXTsgY3VyPVtdOyBsYXN0PU5vbmUKICAgICAgICBmb3IgdyBpbiBib2R5OgogICAgICAgICAgICBpZiBsYXN0IGlzIE5vbmUgb3Igd1sndG9wJ10tbGFzdDw9NDogY3VyLmFwcGVuZCh3KQogICAgICAgICAgICBlbHNlOiByb3dzLmFwcGVuZChjdXIpOyBjdXI9W3ddCiAgICAgICAgICAgIGxhc3Q9d1sndG9wJ10KICAgICAgICBpZiBjdXI6IHJvd3MuYXBwZW5kKGN1cikKICAgICAgICBmb3Igcm93IGluIHJvd3M6CiAgICAgICAgICAgIHJvdz1zb3J0ZWQocm93LGtleT1sYW1iZGEgdzp3Wyd4MCddKQogICAgICAgICAgICBjZWxscz1bXTsgY2VsbD1Ob25lCiAgICAgICAgICAgIGZvciB3IGluIHJvdzoKICAgICAgICAgICAgICAgIHRuPW5vcm0od1sndGV4dCddKS5zdHJpcCgnLicpCiAgICAgICAgICAgICAgICBpZiB0biBpbiBET1c6CiAgICAgICAgICAgICAgICAgICAgY2VsbD17J3gnOndbJ3gwJ10sJ3Rva3MnOltdfTsgY2VsbHMuYXBwZW5kKGNlbGwpCiAgICAgICAgICAgICAgICBlbGlmIGNlbGwgaXMgbm90IE5vbmU6IGNlbGxbJ3Rva3MnXS5hcHBlbmQod1sndGV4dCddKQogICAgICAgICAgICBmb3IgY2VsbCBpbiBjZWxsczoKICAgICAgICAgICAgICAgIGNpPWNvbGluZGV4KGNlbGxbJ3gnXSkKICAgICAgICAgICAgICAgIGlmIGNpPj1sZW4oY29scyk6IGNvbnRpbnVlCiAgICAgICAgICAgICAgICBkYXk9Tm9uZTsgc3RhdD1Ob25lCiAgICAgICAgICAgICAgICBmb3IgdCBpbiBjZWxsWyd0b2tzJ106CiAgICAgICAgICAgICAgICAgICAgaWYgdC5pc2RpZ2l0KCkgYW5kIGRheSBpcyBOb25lOiBkYXk9aW50KHQpOyBjb250aW51ZQogICAgICAgICAgICAgICAgICAgIHRuPW5vcm0odCkKICAgICAgICAgICAgICAgICAgICBpZiB0biBpbiBTVEFUIGFuZCBzdGF0IGlzIE5vbmU6IHN0YXQ9U1RBVFt0bl0KICAgICAgICAgICAgICAgIGlmIGRheSBpcyBOb25lIG9yIHN0YXQgaXMgTm9uZTogY29udGludWUKICAgICAgICAgICAgICAgIG1rLHlyPWNvbHNbY2ldOyBtbj1NT05USE5VTVtta10KICAgICAgICAgICAgICAgIHRyeTogZD1kYXRldGltZS5kYXRlKHlyLG1uLGRheSkKICAgICAgICAgICAgICAgIGV4Y2VwdDogY29udGludWUKICAgICAgICAgICAgICAgIGlmIGQud2Vla2RheSgpPj01OiBjb250aW51ZQogICAgICAgICAgICAgICAgam91cnNbZC5pc29mb3JtYXQoKV09c3RhdApqb3Vycz1kaWN0KHNvcnRlZChqb3Vycy5pdGVtcygpKSkKaW1wb3J0IG9zOyBvcy5tYWtlZGlycygnZGF0YScsZXhpc3Rfb2s9VHJ1ZSkKanNvbi5kdW1wKHsic291cmNlIjoiQ2FsZW5kcmllciBwcmV2aXNpb25uZWwgQ25hbSBHcmFuZCBFc3Qg4oCTIElORzcwMDBBIE5hbmN5IDIwMjUtMjAyOCIsImpvdXJzIjpqb3Vyc30sb3BlbignZGF0YS9jYWxlbmRyaWVyLmpzb24nLCd3JyksZW5zdXJlX2FzY2lpPUZhbHNlLGluZGVudD0wKQpwcmludCgiam91cnM6IixsZW4oam91cnMpKQo=' | base64 -d > parse_repo.py
+          python parse_repo.py
+          rm -f parse_repo.py
+          md5sum data/calendrier.json
+          head -4 data/calendrier.json
+      - name: Commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "rien a committer"; else
+            git commit -m "Calendrier officiel GDR 2025-2028 (rythme alternance)"
+            git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
+          fi
