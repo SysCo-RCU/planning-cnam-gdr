@@ -1,7 +1,7 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-02T09:52:54.491Z",
-  "lastChangeAt": "2026-12-02T09:33:33.984Z",
+  "updatedAt": "2026-12-02T10:12:18.320Z",
+  "lastChangeAt": "2026-12-02T10:12:18.320Z",
   "windowStart": "2026-11-30",
   "windowEnd": "2027-04-18",
   "events": [
@@ -72,25 +72,6 @@
       "group": "2025/2028-ALT-Nancy-ING7000A (P) Annuel",
       "session": 10,
       "sessions": 20,
-      "notes": "Thématique : Foad HSE 114"
-    },
-    {
-      "id": "2026-12-02T09:00|USR248|Chimie",
-      "date": "2026-12-02",
-      "start": "09:00",
-      "end": "12:30",
-      "code": "USR248",
-      "title": "Chimie",
-      "type": "Cours",
-      "exam": false,
-      "room": "Salle 108",
-      "teacher": "M HEBRANT Marc",
-      "centre": "Centre de Nancy",
-      "category": "Cours",
-      "group": "2026/2029-ALT-Nancy-ING7000A (P) Annuel",
-      "ue": "Sciences et techniques de l'ingénieur 2 : physique - chimie",
-      "session": 8,
-      "sessions": 22,
       "notes": "Thématique : Foad HSE 114"
     },
     {
