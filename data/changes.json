@@ -1,5 +1,180 @@
 [
   {
+    "at": "2026-12-02T09:24:36.535Z",
+    "changes": [
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2026-12-02T13:30|USR248|Chimie",
+          "date": "2026-12-02",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2026-12-03T13:30|USR248|Chimie",
+          "date": "2026-12-03",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 108",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2027-01-20T13:30|USR248|Chimie",
+          "date": "2027-01-20",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 303",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2027-03-02T09:00|USR248|Chimie",
+          "date": "2027-03-02",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2027-03-02T13:30|USR248|Chimie",
+          "date": "2027-03-02",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2027-03-05T09:00|USR248|Chimie",
+          "date": "2027-03-05",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2027-03-05T13:30|USR248|Chimie",
+          "date": "2027-03-05",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-03-08T09:00|USR24H|",
+          "date": "2027-03-08",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24H",
+          "title": "",
+          "type": "Examen",
+          "room": "Salle 108",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": true
+        },
+        "after": {
+          "id": "2027-03-08T09:00|USR24H|",
+          "date": "2027-03-08",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24H",
+          "title": "",
+          "type": "Examen",
+          "room": "Salle 108",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": true
+        },
+        "fields": [
+          {
+            "field": "notes",
+            "label": "Remarque",
+            "old": "Composition en présentiel · Thématique : Bilan S1",
+            "new": "Composition en présentiel"
+          }
+        ]
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2027-03-18T13:30|USR248|Chimie",
+          "date": "2027-03-18",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2027-03-19T09:00|USR248|Chimie",
+          "date": "2027-03-19",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR248",
+          "title": "Chimie",
+          "type": "Cours",
+          "room": "Salle 14",
+          "teacher": "M HEBRANT Marc",
+          "exam": false
+        }
+      }
+    ]
+  },
+  {
     "at": "2026-12-01T14:45:59.962Z",
     "changes": [
       {
