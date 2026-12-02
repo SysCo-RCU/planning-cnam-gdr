@@ -1,6 +1,6 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-02T09:43:11.965Z",
+  "updatedAt": "2026-12-02T09:52:54.491Z",
   "lastChangeAt": "2026-12-02T09:33:33.984Z",
   "windowStart": "2026-11-30",
   "windowEnd": "2027-04-18",
@@ -90,7 +90,7 @@
       "group": "2026/2029-ALT-Nancy-ING7000A (P) Annuel",
       "ue": "Sciences et techniques de l'ingénieur 2 : physique - chimie",
       "session": 8,
-      "sessions": 21,
+      "sessions": 22,
       "notes": "Thématique : Foad HSE 114"
     },
     {
