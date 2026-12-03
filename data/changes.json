@@ -1,5 +1,80 @@
 [
   {
+    "at": "2026-12-03T15:05:47.319Z",
+    "changes": [
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-03-17T09:00|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-03-17T09:00|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 201",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 302",
+            "new": "Salle 201"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-03-17T13:30|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-03-17T13:30|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 201",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 302",
+            "new": "Salle 201"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-03T14:56:31.732Z",
     "changes": [
       {
