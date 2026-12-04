@@ -1,6 +1,6 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-03T15:05:47.319Z",
+  "updatedAt": "2026-12-04T11:03:15.076Z",
   "lastChangeAt": "2026-12-03T15:05:47.319Z",
   "windowStart": "2026-11-30",
   "windowEnd": "2027-04-18",
@@ -710,7 +710,7 @@
       "centre": "Centre de Nancy",
       "category": "Examen",
       "session": 1,
-      "sessions": 4,
+      "sessions": 3,
       "notes": "Composition en présentiel · Thématique : Exam FOAD HSE114 Epidémiologie · de 18h à 20h"
     },
     {
