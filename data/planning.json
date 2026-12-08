@@ -1,7 +1,7 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-06T23:09:41.958Z",
-  "lastChangeAt": "2026-12-03T15:05:47.319Z",
+  "updatedAt": "2026-12-08T14:45:40.277Z",
+  "lastChangeAt": "2026-12-08T14:45:40.277Z",
   "windowStart": "2026-12-07",
   "windowEnd": "2027-04-25",
   "events": [
@@ -309,6 +309,23 @@
       "session": 8,
       "sessions": 12,
       "notes": "Composition en présentiel · Thématique : Exam Mr CORNU"
+    },
+    {
+      "id": "2026-12-10T09:00|USR24P|",
+      "date": "2026-12-10",
+      "start": "09:00",
+      "end": "10:00",
+      "code": "USR24P",
+      "title": "",
+      "type": "Cnamathon",
+      "exam": false,
+      "room": "Sera affichée",
+      "teacher": "M FICK Gaël",
+      "centre": "Centre de Nancy",
+      "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
+      "session": 1,
+      "sessions": 45,
+      "notes": "Thématique : Exam Mr CORNU"
     },
     {
       "id": "2026-12-10T09:00|USR24K|Entreprenariat Intrapreneuriat",
@@ -1186,8 +1203,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 1,
-      "sessions": 44,
+      "session": 2,
+      "sessions": 45,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1204,8 +1221,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 1,
-      "sessions": 44,
+      "session": 2,
+      "sessions": 45,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1222,8 +1239,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 1,
-      "sessions": 44,
+      "session": 2,
+      "sessions": 45,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1241,8 +1258,8 @@
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
       "ue": "Transitions S8",
-      "session": 4,
-      "sessions": 44,
+      "session": 5,
+      "sessions": 45,
       "notes": "Thématique : Uniquement pour les ING74 A2"
     },
     {
@@ -1297,8 +1314,8 @@
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
       "ue": "Transitions S8",
-      "session": 5,
-      "sessions": 44,
+      "session": 6,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
@@ -1388,8 +1405,8 @@
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
       "ue": "Transitions S8",
-      "session": 6,
-      "sessions": 44,
+      "session": 7,
+      "sessions": 45,
       "notes": "Thématique : Uniquement pour les ING74 A2"
     },
     {
@@ -1406,8 +1423,8 @@
       "centre": "Centre de Metz",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 7,
-      "sessions": 44,
+      "session": 8,
+      "sessions": 45,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1424,8 +1441,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 8,
-      "sessions": 44,
+      "session": 9,
+      "sessions": 45,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1442,8 +1459,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 8,
-      "sessions": 44,
+      "session": 9,
+      "sessions": 45,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1460,8 +1477,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 8,
-      "sessions": 44,
+      "session": 9,
+      "sessions": 45,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1478,8 +1495,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 11,
-      "sessions": 44,
+      "session": 12,
+      "sessions": 45,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1496,8 +1513,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 11,
-      "sessions": 44,
+      "session": 12,
+      "sessions": 45,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1514,8 +1531,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 11,
-      "sessions": 44,
+      "session": 12,
+      "sessions": 45,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1640,8 +1657,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 14,
-      "sessions": 44,
+      "session": 15,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
@@ -1658,8 +1675,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 14,
-      "sessions": 44,
+      "session": 15,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
@@ -1676,8 +1693,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 14,
-      "sessions": 44,
+      "session": 15,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
@@ -1694,8 +1711,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 17,
-      "sessions": 44,
+      "session": 18,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
@@ -1712,8 +1729,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 17,
-      "sessions": 44,
+      "session": 18,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
@@ -1730,8 +1747,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 17,
-      "sessions": 44,
+      "session": 18,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
@@ -1748,8 +1765,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 20,
-      "sessions": 44,
+      "session": 21,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
@@ -1766,8 +1783,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 20,
-      "sessions": 44,
+      "session": 21,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
@@ -1784,8 +1801,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
-      "session": 20,
-      "sessions": 44,
+      "session": 21,
+      "sessions": 45,
       "notes": "Thématique : FOAD UTC701"
     },
     {
