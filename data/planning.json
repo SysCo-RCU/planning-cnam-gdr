@@ -1,7 +1,7 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-09T09:15:26.738Z",
-  "lastChangeAt": "2026-12-09T09:15:26.738Z",
+  "updatedAt": "2026-12-09T16:26:15.175Z",
+  "lastChangeAt": "2026-12-09T16:26:15.175Z",
   "windowStart": "2026-12-07",
   "windowEnd": "2027-04-25",
   "events": [
@@ -182,25 +182,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
       "session": 1,
-      "sessions": 33
-    },
-    {
-      "id": "2026-12-07T09:00|USR24K|Innovation et Intelligence stragétique#2",
-      "date": "2026-12-07",
-      "start": "09:00",
-      "end": "12:30",
-      "code": "USR24K",
-      "title": "Innovation et Intelligence stragétique",
-      "type": "Cours Transition",
-      "exam": false,
-      "room": "Salle 01",
-      "teacher": "M GRIFFITHS Stéphane",
-      "centre": "Centre de Nancy",
-      "category": "Cours Transition",
-      "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "ue": "Transitions S7",
-      "session": 1,
-      "sessions": 33
+      "sessions": 31
     },
     {
       "id": "2026-12-07T13:30|USR24K|Innovation et Intelligence stragétique",
@@ -217,26 +199,8 @@
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 3,
-      "sessions": 33
-    },
-    {
-      "id": "2026-12-07T13:30|USR24K|Innovation et Intelligence stragétique#2",
-      "date": "2026-12-07",
-      "start": "13:30",
-      "end": "17:00",
-      "code": "USR24K",
-      "title": "Innovation et Intelligence stragétique",
-      "type": "Transitions",
-      "exam": false,
-      "room": "Salle 01",
-      "teacher": "M GRIFFITHS Stéphane",
-      "centre": "Centre de Nancy",
-      "category": "Transitions",
-      "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "ue": "Transitions S7",
-      "session": 3,
-      "sessions": 33
+      "session": 2,
+      "sessions": 31
     },
     {
       "id": "2026-12-08T09:00|USR24K|",
@@ -252,8 +216,8 @@
       "centre": "Centre de Nancy",
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 5,
-      "sessions": 33,
+      "session": 3,
+      "sessions": 31,
       "notes": "Thématique : Lancement Sérious game"
     },
     {
@@ -270,8 +234,8 @@
       "centre": "Centre de Nancy",
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 6,
-      "sessions": 33,
+      "session": 4,
+      "sessions": 31,
       "notes": "Thématique : Lancement Sérious game"
     },
     {
@@ -288,8 +252,8 @@
       "centre": "Centre de Nancy",
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 6,
-      "sessions": 33,
+      "session": 4,
+      "sessions": 31,
       "notes": "Thématique : Lancement Sérious game"
     },
     {
@@ -341,8 +305,8 @@
       "centre": "Centre de Nancy",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 8,
-      "sessions": 33,
+      "session": 6,
+      "sessions": 31,
       "notes": "Thématique : Exam Mr CORNU"
     },
     {
@@ -359,8 +323,8 @@
       "centre": "Centre de Nancy",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 9,
-      "sessions": 33,
+      "session": 7,
+      "sessions": 31,
       "notes": "Thématique : Exam Mr CORNU"
     },
     {
@@ -377,8 +341,8 @@
       "centre": "Centre de Nancy",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 10,
-      "sessions": 33,
+      "session": 8,
+      "sessions": 31,
       "notes": "Thématique : Exam Mr CORNU"
     },
     {
@@ -395,8 +359,8 @@
       "centre": "Centre de Nancy",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 11,
-      "sessions": 33,
+      "session": 9,
+      "sessions": 31,
       "notes": "Thématique : Exam Mr CORNU"
     },
     {
@@ -613,8 +577,8 @@
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 12,
-      "sessions": 33,
+      "session": 10,
+      "sessions": 31,
       "notes": "Thématique : INNOVATION Restitution de l’exploration & atelier Attributs®"
     },
     {
@@ -632,8 +596,8 @@
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 13,
-      "sessions": 33,
+      "session": 11,
+      "sessions": 31,
       "notes": "Thématique : INNOVATION Restitution de l’exploration & atelier Attributs®"
     },
     {
@@ -777,8 +741,8 @@
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 14,
-      "sessions": 33,
+      "session": 12,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -795,8 +759,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 14,
-      "sessions": 33,
+      "session": 12,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -813,8 +777,8 @@
       "centre": "Centre de Nancy",
       "category": "TPAE",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 14,
-      "sessions": 33,
+      "session": 12,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -832,8 +796,8 @@
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 17,
-      "sessions": 33,
+      "session": 15,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -850,8 +814,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 17,
-      "sessions": 33,
+      "session": 15,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -868,8 +832,8 @@
       "centre": "Centre de Nancy",
       "category": "TPAE",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 17,
-      "sessions": 33,
+      "session": 15,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -886,8 +850,8 @@
       "centre": "Centre de Nancy",
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 20,
-      "sessions": 33,
+      "session": 18,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -904,8 +868,8 @@
       "centre": "Centre de Nancy",
       "category": "Cours Transition",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 21,
-      "sessions": 33,
+      "session": 19,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -923,8 +887,8 @@
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 22,
-      "sessions": 33,
+      "session": 20,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -941,8 +905,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 22,
-      "sessions": 33,
+      "session": 20,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -959,8 +923,8 @@
       "centre": "Centre de Nancy",
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 22,
-      "sessions": 33,
+      "session": 20,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -978,8 +942,8 @@
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 25,
-      "sessions": 33,
+      "session": 23,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -997,8 +961,8 @@
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 25,
-      "sessions": 33,
+      "session": 23,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -1016,8 +980,8 @@
       "category": "Transitions",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 25,
-      "sessions": 33,
+      "session": 23,
+      "sessions": 31,
       "notes": "Thématique : Pratique de l'EQRS"
     },
     {
@@ -1053,8 +1017,8 @@
       "category": "TD",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 30,
-      "sessions": 33,
+      "session": 28,
+      "sessions": 31,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1072,8 +1036,8 @@
       "category": "TPAE",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 28,
-      "sessions": 33,
+      "session": 26,
+      "sessions": 31,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1091,8 +1055,8 @@
       "category": "TPAE",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 28,
-      "sessions": 33,
+      "session": 26,
+      "sessions": 31,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1110,8 +1074,8 @@
       "category": "TD",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 33,
-      "sessions": 33,
+      "session": 31,
+      "sessions": 31,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1129,8 +1093,8 @@
       "category": "TPAE",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 31,
-      "sessions": 33,
+      "session": 29,
+      "sessions": 31,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1148,8 +1112,8 @@
       "category": "TPAE",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
-      "session": 31,
-      "sessions": 33,
+      "session": 29,
+      "sessions": 31,
       "notes": "Thématique : Bilan S1"
     },
     {
