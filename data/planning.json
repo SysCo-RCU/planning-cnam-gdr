@@ -1,7 +1,7 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-08T14:45:40.277Z",
-  "lastChangeAt": "2026-12-08T14:45:40.277Z",
+  "updatedAt": "2026-12-09T09:15:26.738Z",
+  "lastChangeAt": "2026-12-09T09:15:26.738Z",
   "windowStart": "2026-12-07",
   "windowEnd": "2027-04-25",
   "events": [
@@ -771,7 +771,7 @@
       "title": "Innovation et Intelligence stragétique",
       "type": "Cours Transition",
       "exam": false,
-      "room": "Salle 13",
+      "room": "Salle 303",
       "teacher": "M GARENC Philippe",
       "centre": "Centre de Nancy",
       "category": "Cours Transition",
@@ -826,7 +826,7 @@
       "title": "Innovation et Intelligence stragétique",
       "type": "Cours Transition",
       "exam": false,
-      "room": "Salle 13",
+      "room": "Salle 303",
       "teacher": "M GARENC Philippe",
       "centre": "Centre de Nancy",
       "category": "Cours Transition",
