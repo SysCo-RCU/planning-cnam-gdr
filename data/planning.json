@@ -1,9 +1,9 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-10T08:11:47.491Z",
+  "updatedAt": "2026-12-13T23:09:23.754Z",
   "lastChangeAt": "2026-12-10T08:11:47.491Z",
-  "windowStart": "2026-12-07",
-  "windowEnd": "2027-04-25",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2027-05-02",
   "events": [
     {
       "id": "2026-11-30T09:00|USR24J|",
@@ -396,8 +396,7 @@
       "category": "TPAE",
       "group": "2025/2028-ALT-Nancy-ING7000A (P) Annuel",
       "session": 21,
-      "sessions": 24,
-      "notes": "Thématique : Exam Mr CORNU"
+      "sessions": 24
     },
     {
       "id": "2027-01-11T13:30|USR24H|",
